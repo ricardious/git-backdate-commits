@@ -1,5 +1,5 @@
 ---
-name: Git Backdate Commits
+name: git-backdate-commits
 description: Creates Git commits with custom author and committer dates while handling history rewrite risks safely.
 ---
 
